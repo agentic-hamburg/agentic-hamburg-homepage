@@ -19,7 +19,7 @@ Well, we've got just the thing to fix that.
 
 **The Agentic Conf Hamburg 2026 after movie is here** – and we promise it'll put some energy back into your Friday.
 
-👉 **[Watch the After Movie on Bluesky](https://bsky.app/profile/stefanmunz.bsky.social/post/3mka2hlhkea2k)**
+👉 **[Watch the After Movie on YouTube](https://youtu.be/JgskIih8fQ4)**
 
 ## Thank You – To All of You
 
@@ -37,4 +37,4 @@ Watching this video back, we're reminded why we started Agentic Hamburg in the f
 
 Hit play. Relive the day. And have a great weekend.
 
-👉 **[Watch the After Movie on Bluesky](https://bsky.app/profile/stefanmunz.bsky.social/post/3mka2hlhkea2k)**
+👉 **[Watch the After Movie on YouTube](https://youtu.be/JgskIih8fQ4)**
